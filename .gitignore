@@ -1,4 +1,10 @@
+# Generated tokenizer files
 *.pkl
-.venv
+*.pickle
 
-*.json
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
