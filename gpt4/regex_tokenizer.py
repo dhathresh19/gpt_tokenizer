@@ -44,6 +44,8 @@ class RegexTokenizer:
         return tokenizer
 
     def train(self, text: str, vocab_size: int) -> None:
+        self.merges: dict = {}
+        self.vocab: dict = {idx: bytes([idx]) for idx in range(256)}
         word_list = re.findall(self.re_pattern, text)
         tokens_list = [list(word.encode("utf-8")) for word in word_list]
         i = 256
